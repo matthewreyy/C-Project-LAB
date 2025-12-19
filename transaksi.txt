@@ -1,0 +1,4 @@
+TRX20251212210249,2025-12-12,21:02:49,Matthew Rey Jansen,085102787733,matthew.rj1703@gmail.com,Dako 35,Kartu Kredit/Debit,BUY,iPhone 16 Pro,NEW,23000000
+TRX20251212210743,2025-12-12,21:07:43,Matthew Rey,085102787733,matthew.rj1703@gmail.com,Dako 35,Kartu Kredit/Debit,BUY,iPhone XR,NEW,4500000
+TRX20251212210908,2025-12-12,21:09:08,matthew rey,085,matthew.rj1703@gmail.com,dako 35,Kartu Kredit/Debit,BUY,iPhone XR,SECOND,3000000
+TRX20251218181114,2025-12-18,18:11:14,m,9202993993,matthew.rj1703@gmail.com,-1,E-Wallet,BUY,iPhone 16 Pro,NEW,23000000
